@@ -1,1 +1,2 @@
-# linling
+git init
+
